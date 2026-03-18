@@ -2341,7 +2341,7 @@ body {
 	}
 	.sticky-header .site-navigation ul.navigation > li.active > a,
 	.sticky-header .site-navigation ul.navigation > li.active > a:after{
-		color: rgba(255, 255, 255,.8);
+		color: var(--pbmit-link-color-hover);
 	}
 	.pbmit-right-box .pbmit-button-box-second {
 		padding-left: 30px;
@@ -2409,6 +2409,23 @@ body {
 	.site-navigation ul.navigation > li > a:hover{
 		color: var(--pbmit-global-color);
    	}
+	.header-style-1 .site-navigation ul.navigation > li.active > a,
+	.header-style-1 .site-navigation ul.navigation > li.active > a:hover{
+		color: var(--pbmit-link-color-hover) !important;
+		font-weight: 700 !important;
+	}
+	.header-style-1 .site-navigation ul.navigation > li.active{
+		position: relative;
+	}
+	.header-style-1 .site-navigation ul.navigation > li.active::after{
+		content: "";
+		position: absolute;
+		left: 20px;
+		right: 20px;
+		bottom: 16px;
+		height: 2px;
+		background-color: var(--pbmit-link-color-hover);
+	}
 	.main-menu .navigation > li > ul , .main-menu .navigation > li > ul > li > ul {
 		min-width: 250px;
 		position: absolute;

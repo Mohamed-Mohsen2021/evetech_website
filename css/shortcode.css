@@ -2454,6 +2454,11 @@ body {
 .header-style-1 .site-navigation ul.navigation > li > a{
 	color: var(--pbmit-blackish-color);
 }
+.header-style-1 .site-navigation ul.navigation > li.active > a,
+.header-style-1 .site-navigation ul.navigation > li.active > a:hover{
+	color: var(--pbmit-link-color-hover);
+	font-weight: 600;
+}
 .header-style-1.site-header .pbmit-header-search-btn a{
 	color: var(--pbmit-blackish-color);
 }
