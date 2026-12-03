@@ -242,6 +242,15 @@
 .testimonial-one-rightbox{
 	padding-left: 50px;
 }
+.client-one{
+	margin-bottom: 40px;
+}
+.client-one .swiper-wrapper{
+	align-items: center;
+}
+.client-one .swiper-slide{
+	height: auto;
+}
 .client-one:before{
 	position: absolute;
     content: "";
